@@ -1,0 +1,351 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  body {
+    background-color: #f4f4f4;
+    color: #333;
+  }
+  
+  .heading { 
+    text-align: center;
+    padding: 40px 20px;
+  }
+  
+  .heading h1 {
+    font-size: 2.5rem;
+    color: #000000;
+  }
+  
+  .heading p {
+    font-size: 1rem;
+    max-width: 700px;
+    margin: 10px auto;
+    color: #666;
+  }
+  
+  .box1 {
+    display: flex;
+    justify-content: center;
+    padding: 40px 50px;
+  }
+  
+  .about-us {
+    background: #fff;
+    max-width: 900px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .about-image img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+  }
+  
+  .about-us h2 {
+    font-size: 2rem;
+    margin-top: 20px;
+    color: #eedece;
+  }
+  
+  .about-us p {
+    text-align: center;
+    margin-top: 10px;
+    line-height: 1.6;
+    color: #555;
+  }
+  
+  .read-more {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #000000;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+  }
+  
+  .read-more:hover {
+    background: #ebdbcd;
+  }
+  
+  /* General Styles */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  body {
+    background-color: #f9f9f9;
+    color: #333;
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  
+  .consultation {
+    padding: 50px 0;
+  }
+  
+  .consultation-content {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+  
+  .text-content {
+    flex: 2;
+  }
+  
+  .text-content h1 {
+    font-size: 2.5rem;
+    color: #2c3e50;
+    margin-bottom: 20px;
+  }
+  
+  .text-content p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: #555;
+  }
+  
+  .side-content {
+    flex: 1;
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .side-content img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 20px;
+  }
+  
+  .info-box h2 {
+    font-size: 1.5rem;
+    color: #2c3e50;
+    margin-bottom: 15px;
+  }
+  
+  .info-box p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 20px;
+  }
+  
+  .contact-btn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #3498db;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: background-color 0.3s ease;
+  }
+  
+  .contact-btn:hover {
+    background-color: #2179b8;
+  }
+  
+  /* General Styles */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  body {
+    background-color: #f9f9f9;
+    color: #333;
+  }
+  
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+  
+  /* Consulting Section */
+  .consulting-section {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 50px 0;
+  }
+  
+  .consulting-content {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  
+  .image-content {
+    position: relative;
+    flex: 1;
+  }
+  
+  .image-content img {
+    width: 100%;
+    border-radius: 8px;
+  }
+  
+  .play-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 60px;
+    height: 60px;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+  }
+  
+  .play-button span {
+    font-size: 24px;
+    color: #3498db;
+  }
+  
+  .text-content {
+    flex: 1.5;
+  }
+  
+  .text-content h1 {
+    font-size: 2.5rem;
+    color: #2c3e50;
+    margin-bottom: 20px;
+  }
+  
+  .text-content p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 20px;
+  }
+  
+  @media (max-width: 768px) {
+    .about-us {
+        text-align: center;
+    }
+  
+    .about-image img {
+        width: 100%;
+    }
+  
+    .heading h1 {
+        font-size: 2rem;
+    }
+  }
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  body {
+    background-color: #f9f9f9;
+    color: #333;
+  }
+  
+  .testimonial-section {
+    text-align: center;
+    padding: 50px 20px;
+  }
+  
+  .testimonial-section h1 {
+    font-size: 2.5rem;
+    color: #2c3e50;
+    margin-bottom: 10px;
+  }
+  
+  .testimonial-section p {
+    font-size: 1rem;
+    color: #666;
+    max-width: 600px;
+    margin: 0 auto 40px;
+  }
+  
+  .testimonial-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  
+  .testimonial {
+    background-color: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 20px;
+    max-width: 300px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    position: relative;
+    text-align: center;
+    transition: transform 0.3s ease;
+  }
+  
+  .testimonial:hover {
+    transform: scale(1.05);
+  }
+  
+  .testimonial .quote {
+    font-size: 3rem;
+    color: #3498db;
+    position: absolute;
+    top: -20px;
+    left: 20px;
+  }
+  
+  .testimonial img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+  }
+  
+  .testimonial p {
+    font-size: 0.9rem;
+    color: #c9c9c9;
+    margin-bottom: 15px;
+    line-height: 1.5;
+  }
+  
+  .testimonial h3 {
+    font-size: 1.1rem;
+    color: #cac6c6;
+    margin-bottom: 5px;
+  }
+  
+  .testimonial span {
+    font-size: 0.9rem;
+    color: #000000;
+  }
+  

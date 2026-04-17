@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eyeframes</title>
+   <link rel="stylesheet" href="assests/CSS/bootstrap.css">
+   <link rel="stylesheet" href="assests/CSS/style.css">
+    <script src="assests/JS/glases.js"></script>
+</head>
+<body>
+  <div id="navbar1"></div>
+  <div class="bg-image">
+    <img src="assests/banner.img/sunglass banner.jpg" alt="">
+      </div>
+    <br><br><br>
+
+<h1 class="d-flex justify-content-center text-dark"><b><i>Nike Collection</i></b></h1>
+ <div class="container-fluid mt-5">
+<div class="row">
+  <script>
+    nikesunglass.forEach(function(glases2) {
+     document.write(`<div class="col-md-6 col-sm-6 col-lg-3 mb-4">
+           <div class="card-container">
+               <div class="card">
+                   <div class="card-face card-front">
+                       <img src="${glases2.img}" alt="Eyeframes">
+                       <h3>${glases2.title}</h3>
+                       <p>${glases2.des}</p>
+                       <p>${glases2.price}</p>
+                   </div>
+                   <div class="card-face card-back">
+                        <h1 class="product-name">Rare Collectible </h1>
+        <p class="price">
+            <span class="original-price">$220.00</span> <span class="discounted-price">${glases2.price}</span>
+        </p>
+        <div class="rating">
+            ⭐⭐⭐⭐☆ (120 reviews)
+        </div>
+        <p class="description">Stylish and UV-protective sunglasses designed for comfort and elegance, perfect for any occasion. Enhance your look while shielding your eyes from the sun.</p>
+         <a href="checkoutpage.html"><button class="buy-now-btn">Buy Now</button></a>
+                   </div>
+               </div>
+           </div>
+       </div>
+   `)
+    });
+
+</script>
+</div>
+ </div>
+
+ <footer id="footer"></footer>
+
+ <script src="assests/JS/bootstrap.js"></script>
+ <script src="assests/JS/script.js"></script>
+</body>
+</html>
+
+

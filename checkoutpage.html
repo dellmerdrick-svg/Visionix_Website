@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transparent Checkout</title>
+    <link rel="stylesheet" href="assests/CSS/bootstrap.css">
+    <link rel="stylesheet" href="assests/CSS/checkout.css">
+</head>
+<body>
+    <div class="container">
+        
+        <h2>Checkout page</h2>
+<br>
+        <form>
+            <label for="country">Country</label>
+            <select id="country">
+                <option>United States</option>
+            </select>
+
+            <label for="first-name">First Name</label>
+            <input type="text" id="first-name" placeholder="Enter First Name">
+
+            <label for="last-name">Last Name</label>
+            <input type="text" id="last-name" placeholder="Enter Last Name">
+
+            <label for="address">Address 1</label>
+            <input type="text" id="address" placeholder="Street Address">
+
+            <label for="address2">Address 2 (Optional)</label>
+            <input type="text" id="address2" placeholder="Apartment, Suite, Unit, Floor">
+
+            <label for="zip">Zip Code</label>
+            <input type="text" id="zip" placeholder="Enter Zip Code">
+
+            <label for="city">City</label>
+            <input type="text" id="city" placeholder="Enter City">
+
+            <label for="state">State</label>
+            <select id="state">
+                <option>Select State</option>
+            </select>
+
+            <label for="phone">Phone</label>
+            <input type="text" id="phone" placeholder="Enter Phone Number">
+
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="To Receive Order Confirmation">
+
+            <div class="checkbox-container">
+                <input type="checkbox" id="newsletter">
+                <label for="newsletter" style="margin-top: -0.3%;">Sign Up for Weekly B&H Email Newsletters</label>
+            </div>
+
+            <button type="submit" class="button" id="btn">Proceed to Payment</button>
+        </form>
+    </div>
+
+    <script src="assests/JS/bootstrap.js"></script>
+    <script src="assests/JS/checkout.js"></script>
+</body>
+</html>
