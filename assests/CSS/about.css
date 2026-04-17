@@ -1,4 +1,4 @@
-* {
+/* * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -76,10 +76,10 @@
   
   .read-more:hover {
     background: #ebdbcd;
-  }
+  } */
   
   /* General Styles */
-  * {
+  /* * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -166,10 +166,10 @@
   
   .contact-btn:hover {
     background-color: #2179b8;
-  }
+  } */
   
   /* General Styles */
-  * {
+  /* * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -185,10 +185,10 @@
     max-width: 1200px;
     margin: 0 auto;
     padding: 20px;
-  }
+  } */
   
   /* Consulting Section */
-  .consulting-section {
+  /* .consulting-section {
     display: flex;
     align-items: center;
     gap: 30px;
@@ -270,10 +270,7 @@
     font-family: 'Poppins', sans-serif;
   }
   
-  body {
-    background-color: #f9f9f9;
-    color: #333;
-  }
+
   
   .testimonial-section {
     text-align: center;
@@ -348,4 +345,207 @@
     font-size: 0.9rem;
     color: #000000;
   }
-  
+   */
+
+
+
+   /* =========================
+   ABOUT PAGE ONLY STYLES
+   Scoped properly
+========================= */
+
+.about-page {
+  background-color: #f4f4f4;
+  color: #333;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== Heading ===== */
+.about-page .heading {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.about-page .heading h1 {
+  font-size: 2.8rem;
+  color: #000;
+  font-weight: 700;
+}
+
+/* ===== Layout Wrapper ===== */
+.about-page .box1 {
+  display: flex;
+  justify-content: center;
+  padding: 40px 50px;
+}
+
+/* ===== CONSULTATION SECTION ===== */
+.about-page .consultation {
+  width: 100%;
+}
+
+.about-page .consultation-content {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+/* LEFT TEXT */
+.about-page .consultation .text-content {
+  flex: 2;
+}
+
+.about-page .consultation .text-content h1 {
+  font-size: 2.3rem;
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+.about-page .consultation .text-content p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.about-page .consultation .text-content img {
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+/* RIGHT BOX */
+.about-page .side-content {
+  flex: 1;
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+.about-page .side-content img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.about-page .info-box h2 {
+  font-size: 1.4rem;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.about-page .info-box p {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+/* BUTTON */
+.about-page .contact-btn {
+  display: inline-block;
+  padding: 10px 18px;
+  background: #3498db;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.about-page .contact-btn:hover {
+  background: #2179b8;
+  transform: translateY(-2px);
+}
+
+/* ===== SECOND SECTION ===== */
+.about-page .consulting-section {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 50px 0;
+  flex-wrap: wrap;
+}
+
+.about-page .consulting-section .image-content {
+  flex: 1;
+}
+
+.about-page .consulting-section .image-content img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.about-page .consulting-section .text-content {
+  flex: 1.5;
+}
+
+.about-page .consulting-section .text-content h1 {
+  font-size: 2.3rem;
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+.about-page .consulting-section .text-content p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.7;
+}
+
+/* ===== TESTIMONIAL ===== */
+.about-page .testimonial-section {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.about-page .testimonial-section h1 {
+  font-size: 2.5rem;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+.about-page .review-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.about-page .review-card img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.about-page .review-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+}
+
+.about-page .review-card p {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.about-page .review-card span {
+  color: gold;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .about-page .consultation-content,
+  .about-page .consulting-section {
+    flex-direction: column;
+  }
+
+  .about-page .box1 {
+    padding: 20px;
+  }
+
+  .about-page .heading h1 {
+    font-size: 2rem;
+  }
+}
